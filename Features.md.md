@@ -24,4 +24,5 @@ File Structure
 
 - PHP (minimum version 7.0)
 - MySQL
-             [Next page](pagina.md)
+             
+          [Next page](pagina.md)
