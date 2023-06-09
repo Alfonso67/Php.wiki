@@ -1,4 +1,6 @@
- Installation
+| [Home](Home.md) | |[Features](Features.md) | |[Installation](Installation.md) | [About](About.md) | [Contact](Contact.md) 
+
+Installation
 
 1. Clone the repository to your local machine.
 2. Import the provided SQL file (`room_reservation.sql`) into your MySQL database.
