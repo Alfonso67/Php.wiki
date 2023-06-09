@@ -1,4 +1,6 @@
- Features
+ | [Home](Home.md) | |[Features](Features.md) | |[Installation](Installation.md) | [About](About.md) | [Contact](Contact.md)
+
+Features
 
 - User registration and login
 - Search for available rooms based on name and date range
